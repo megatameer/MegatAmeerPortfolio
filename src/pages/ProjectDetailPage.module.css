@@ -1,0 +1,35 @@
+.page { padding-block: 54px 30px; }
+.backLink { display: inline-flex; align-items: center; gap: 9px; color: var(--color-text-secondary); font-family: var(--font-mono); font-size: 10px; letter-spacing: .07em; text-transform: uppercase; }
+.backLink:hover { color: var(--color-accent); }
+.headingRow { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; padding-block: 70px 45px; }
+.kicker { color: var(--color-accent-secondary); font-family: var(--font-mono); font-size: 10px; letter-spacing: .1em; }
+.headingRow h1 { margin: 16px 0; color: var(--color-text-primary); font-family: var(--font-display); font-size: clamp(54px, 8vw, 92px); font-weight: 400; line-height: .98; letter-spacing: -.05em; }
+.subtitle { max-width: 720px; margin: 0; color: var(--color-text-secondary); font-size: 16px; line-height: 1.7; }
+.year { color: var(--color-accent); font-family: var(--font-mono); font-size: 12px; }
+.specimen { min-height: 330px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 25px; background: var(--color-surface); border: 1px solid var(--color-border); text-align: center; }
+.specimen span, .specimen small { color: var(--color-text-muted); font-family: var(--font-mono); font-size: 9px; letter-spacing: .1em; }
+.specimen p { margin: 0; color: var(--color-text-primary); font-family: var(--font-display); font-size: clamp(25px, 4vw, 42px); }
+.contentBlock { max-width: 880px; padding-block: 58px; border-bottom: 1px solid var(--color-border); }
+.contentBlock h2 { margin: 10px 0; color: var(--color-text-primary); font-family: var(--font-display); font-size: 38px; font-weight: 400; }
+.contentBlock > p:not(.kicker):not(.disclaimer) { max-width: 720px; color: var(--color-text-secondary); font-size: 14px; line-height: 1.9; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 23px; }
+.metrics div { display: grid; gap: 8px; padding: 18px; background: var(--color-surface); border: 1px solid var(--color-border); }
+.metrics strong { color: var(--color-accent); font-family: var(--font-display); font-size: 35px; font-weight: 400; }
+.metrics span { color: var(--color-text-secondary); font-size: 11px; line-height: 1.5; }
+.disclaimer { margin-top: 18px; color: var(--color-text-muted); font-size: 11px; line-height: 1.7; }
+.technologyList { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+.technologyList span { padding: 9px 11px; border: 1px solid var(--color-border-strong); color: var(--color-text-secondary); font-family: var(--font-mono); font-size: 10px; }
+.nextProject { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-block: 45px; }
+.nextProject span { color: var(--color-text-muted); font-family: var(--font-mono); font-size: 9px; letter-spacing: .1em; }
+.nextProject a { display: inline-flex; align-items: center; gap: 8px; color: var(--color-text-primary); font-size: 13px; }
+.nextProject a:hover { color: var(--color-accent); }
+@media (max-width: 650px) {
+  .page { padding-top: 32px; }
+  .headingRow { padding-block: 50px 30px; }
+  .headingRow h1 { font-size: 58px; }
+  .year { font-size: 10px; }
+  .specimen { min-height: 240px; }
+  .contentBlock { padding-block: 42px; }
+  .contentBlock h2 { font-size: 31px; }
+  .nextProject { align-items: flex-start; flex-direction: column; }
+}

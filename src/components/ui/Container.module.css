@@ -1,0 +1,2 @@
+.container { width: min(calc(100% - 64px), var(--container-width)); margin-inline: auto; }
+@media (max-width: 800px) { .container { width: min(calc(100% - 40px), var(--container-width)); } }

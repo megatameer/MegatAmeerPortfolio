@@ -1,0 +1,4 @@
+@media (prefers-reduced-motion: no-preference) {
+  .section { animation: section-entry .45s ease both; }
+  @keyframes section-entry { from { opacity: .94; } to { opacity: 1; } }
+}
