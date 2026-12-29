@@ -203,3 +203,22 @@
 @media (prefers-reduced-motion: reduce) {
   .projectCard, .photoArrow, .primaryButton, .secondaryButton { transition: none; }
 }
+
+/* EDUCATION MOBILE OVERLAP FIX */
+@media (max-width: 720px) {
+  .educationCard {
+    min-height: auto;
+  }
+
+  .educationCard h3,
+  .educationCard p {
+    max-width: 100%;
+  }
+
+  .educationResult {
+    position: static;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 14px;
+  }
+}
