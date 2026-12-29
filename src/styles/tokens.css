@@ -1,25 +1,38 @@
 :root {
   color-scheme: dark;
-  --color-background: #111820;
-  --color-surface: #1b252d;
-  --color-surface-subtle: #151e26;
-  --color-surface-raised: #29343c;
-  --color-text-primary: #e9e4d9;
-  --color-text-secondary: #a9aba6;
-  --color-text-muted: #747e82;
-  --color-accent: #c47a55;
-  --color-accent-hover: #d18b66;
-  --color-accent-secondary: #86a0a3;
-  --color-border: #2b363f;
-  --color-border-strong: #35424a;
-  --font-display: 'Newsreader', Georgia, serif;
-  --font-body: 'Manrope', Arial, sans-serif;
-  --font-mono: 'IBM Plex Mono', Consolas, monospace;
-  --container-width: 1240px;
+  --color-background: #111923;
+  --color-surface: #1A2633;
+  --color-surface-soft: #202E3D;
+  --color-surface-blue: #23384F;
+  --color-surface-warm: #383226;
+  --color-surface-coral: #3B2B2D;
+  --color-surface-inverse: #26394D;
+  --color-text-primary: #F1F3F5;
+  --color-text-secondary: #C0CAD5;
+  --color-text-muted: #91A0AF;
+  --color-text-warm: #EBD18A;
+  --color-text-inverse: #F8FAFC;
+  --color-on-accent: #111923;
+  --color-accent: #8CB4EE;
+  --color-accent-hover: #A7C6F2;
+  --color-accent-warm: #F0A084;
+  --color-accent-yellow: #E6C777;
+  --color-border: #344456;
+  --color-border-strong: #4B5F73;
+  --color-border-warm: #5B4E35;
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'DM Sans', Arial, sans-serif;
+  --font-mono: 'Space Mono', Consolas, monospace;
+  --container-width: 1180px;
   --header-height: 76px;
-  --section-space: clamp(76px, 9vw, 120px);
+  --section-space: clamp(68px, 8vw, 104px);
   --transition-fast: 180ms ease;
   --transition-medium: 280ms ease;
   --z-header: 100;
   --z-index: 20;
+  --shadow-soft: 0 18px 45px rgb(0 0 0 / 32%);
+}
+
+html, body {
+  color-scheme: dark;
 }

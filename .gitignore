@@ -7,3 +7,6 @@ dist/
 .DS_Store
 Thumbs.db
 *.log
+
+# Private review-only images; never commit or deploy these.
+private-review-assets/

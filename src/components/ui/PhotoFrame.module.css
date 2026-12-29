@@ -1,0 +1,19 @@
+.frame { position: relative; min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--color-border); border-radius: 15px; background: var(--color-surface-soft); }
+.frame img { width: 100%; height: 100%; min-height: 100%; object-fit: cover; transition: transform 450ms cubic-bezier(.2,.7,.2,1); }
+.frame:hover img { transform: scale(1.035); }
+.portrait { aspect-ratio: 4 / 5; }
+.landscape { aspect-ratio: 16 / 10; }
+.wide { aspect-ratio: 16 / 8; }
+.square { aspect-ratio: 1 / 1; }
+.tall { aspect-ratio: 3 / 4; }
+.blue { --slot-bg: #24384D; --slot-ink: #C5D9F3; --slot-accent: #405C7A; }
+.coral { --slot-bg: #3B2B2D; --slot-ink: #F0B19B; --slot-accent: #754C4D; }
+.yellow { --slot-bg: #383226; --slot-ink: #EBD18A; --slot-accent: #75613A; }
+.lilac { --slot-bg: #342E45; --slot-ink: #D1C4F1; --slot-accent: #5E527E; }
+.placeholder { display: flex; width: 100%; height: 100%; min-height: 170px; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 22px; color: var(--slot-ink); background: radial-gradient(circle at 80% 15%, rgb(255 255 255 / 5%), transparent 30%), var(--slot-bg); text-align: center; }
+.photoNumber { align-self: flex-start; font-family: var(--font-mono); font-size: 9px; font-weight: 700; letter-spacing: .08em; opacity: .7; }
+.cameraMark { display: grid; width: 52px; height: 52px; place-items: center; border: 1px dashed currentColor; border-radius: 50%; background: rgb(255 255 255 / 6%); }
+.placeholder strong { max-width: 240px; font-size: 14px; }
+.placeholder small { max-width: 260px; font-size: 11px; line-height: 1.55; opacity: .78; }
+.frame figcaption { padding: 9px 12px; color: var(--color-text-secondary); background: var(--color-surface); font-size: 11px; line-height: 1.5; }
+@media (max-width: 600px) { .placeholder { min-height: 145px; padding: 16px; } .placeholder small { font-size: 10px; } }
